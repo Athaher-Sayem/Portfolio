@@ -25,7 +25,6 @@ PORTFOLIO = {
         "I believe that great engineers are also great communicators and mentors."
     ),
     "email": "athahersayem336@gmail.com",
-    "phone": "+880 1775692383",
     "location": "Bhola, Barisal, Bangladesh",
     "github": "https://github.com/Athaher-Sayem",
     "linkedin": "https://www.linkedin.com/in/athaher-sayem-3656671b8/",
