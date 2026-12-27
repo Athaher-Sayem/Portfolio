@@ -8,3 +8,7 @@ Built with Flask and Bootstrap 5. To run it:
 pip install -r requirements.txt
 python app.py
 ```
+
+## Licence
+
+[MIT](LICENSE).
